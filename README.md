@@ -1,27 +1,20 @@
 # Inventory-App (Games & Displays)
 
-Meine vierte Android-App. In diesem Projekt übe ich Kotlin und Jetpack Compose mit einer einfachen Inventar-App für Spiele und Bildschirme/TVs.
+Meine vierte Android-App. Mit diesem Projekt wollte ich üben, in Kotlin und Jetpack Compose mehrere Seiten und Listen zu erstellen.
 
-## Was die App aktuell kann
+## Was die App kann
 
-- Eine Liste mit Beispieldaten für Spiele und Displays anzeigen
-- Spiele und Displays über Formulare hinzufügen
-- Einträge aus den Listen löschen
-- Zwischen Homescreen, Listen und Formularen wechseln
+- Beispieldaten zu Spielen und Bildschirmen/TVs anzeigen
+- Zwischen den Bereichen Spiele und Bildschirme wechseln
+- Neue Spiele und Bildschirme hinzufügen
+- Einträge wieder aus den Listen löschen
 
-Beim Start öffnet sich derzeit direkt das Formular zum Hinzufügen eines Spiels.
+## Was ich dabei geübt habe
 
-## Was ich dabei umgesetzt habe
-
-- Datenklassen für Spiele (`Game`) und Displays (`Display`)
-- Zustände und Listen mit `remember` und `mutableStateListOf` verwalten
-- Listen mit `LazyColumn` anzeigen
-- Daten und Callback-Funktionen an die verschiedenen Screens übergeben
-- Formularfelder nach dem Hinzufügen zurücksetzen
-
-## Aktueller Stand und Einschränkungen
-
-Die Einträge werden nur im Arbeitsspeicher gehalten und nicht dauerhaft gespeichert. Beim Neustart der App werden wieder die Beispieldaten geladen. Ungültige oder leere Zahlenfelder werden derzeit als `0` gespeichert; die Formulare prüfen außerdem nicht, ob alle Textfelder ausgefüllt sind.
+- Eigene Datenklassen für Spiele (`Game`) und Bildschirme (`Display`) erstellen
+- Mit Compose-Zuständen steuern, welche Seite und welche Einträge angezeigt werden
+- Einträge mit `LazyColumn` in Listen anzeigen
+- Werte aus Eingabefeldern übernehmen und nach dem Hinzufügen die Felder leeren
 
 ## Technologien
 
